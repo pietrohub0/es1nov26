@@ -1,0 +1,11 @@
+package es1nov26;
+
+public class QuotationTest {
+
+	public static void main(String[] args) {
+		Quotation myQuotation = new Quotation();
+		myQuotation.display();
+	
+	}
+
+}
